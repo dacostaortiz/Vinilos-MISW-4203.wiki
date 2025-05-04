@@ -1,0 +1,45 @@
+_Nota: Para este Sprint se habló en la clase con el profesor Camilo debido a que somos dos integrantes y nos comentó que para esta entrega 1 HU estaría bien, se  espera que para la entrega 2 existan 3 HUs._
+
+# Diagramas de Arquitectura
+
+Nota: Hay elementos como Artista y Coleccionista que aún no están implementados por el alcance de esta entrega pero hacen parte del proyecto.
+
+| Componentes | Contexto  | Paquetes | Dominio |
+|----------|---------|----------|---------
+![Modelo_Componentes_Vinilos drawio](https://github.com/user-attachments/assets/4aa36a4e-3633-402f-8682-0756881d4939)| ![Modelo_Contexto_Vinilos drawio](https://github.com/user-attachments/assets/2d32ac33-cf54-4d20-bfc6-aed7586fa71c)|  ![Modelo_Paquetes_Vinilos drawio](https://github.com/user-attachments/assets/7cb12831-c59f-4504-a3f8-96da0aed2200)| ![Modelo_Clases_Vinilos drawio](https://github.com/user-attachments/assets/73c23c0b-2693-4dc4-9f71-c913a10ac104)| 
+
+# Estrategia de Pruebas
+
+[Estrategia de Pruebas Vinilos.pdf](https://github.com/user-attachments/files/19932494/Estrategia.de.Pruebas.Vinilos.pdf)
+
+# Resultados de Pruebas E2E Espresso
+
+Para este Sprint el alcance era únicamente una HU, a continuación se encuentra la evidencia de los resultados de las pruebas para [HU001](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166272&issue=PabloArrietaL%7CVinilos-MISW-4203%7C1)
+
+<img width="1512" alt="image" src="https://github.com/user-attachments/assets/fb2f82eb-086e-482f-9813-6135d1ade865" />
+
+En esta entrega, se implementó exitosamente la estrategia de pruebas E2E para validar la funcionalidad definida en [HU001](https://github.com/users/PabloArrietaL/projects/3/views/1?pane=issue&itemId=104166272&issue=PabloArrietaL%7CVinilos-MISW-4203%7C1), asegurando que la navegación desde la pantalla principal hasta el la vista de Albums se realice correctamente. Las pruebas verificaron que los elementos clave, como el título, la lista de álbumes, la descripción y el estado del ProgressBar, se muestren adecuadamente al usuario. Esta estrategia permitió asegurar que los requisitos funcionales de la HU se cumplieron de manera efectiva, validando el comportamiento esperado de la aplicación en un flujo completo de interacción.
+
+# Bitácora Semana 3
+
+Durante la segunda semana, el equipo de trabajo, conformado únicamente por Diego y Mariana, se centró en la revisión de la entrega del Sprint 1, para lo cual se revisaron los requerimientos y se ajustaron las tareas conforme a la nueva distribución de trabajo.
+
+En paralelo, se llevó a cabo una retropectiva en la que ambos miembros del equipo discutieron los avances y desafíos enfrentados durante la semana. Se plantearon acciones para mejorar la colaboración y optimizar el uso del tiempo, dado que ahora el equipo está conformado solo por dos personas. Durante la retrospectiva, se acordó ajustar el backlog del proyecto para reflejar esta nueva situación, reduciendo la carga de trabajo en las próximas semanas y reordenando las tareas en función de las prioridades actuales.
+
+Diego asumió la responsabilidad de comenzar con la implementación del patrón MVVM (Model-View-ViewModel), específicamente para abordar la HU001 (Historia de Usuario 1), que está relacionada con la carga y presentación del catálogo de álbumes. En este sentido, Diego comenzó a trabajar en la estructura del proyecto y en la integración del backend para asegurar que los datos del catálogo se obtengan y presenten correctamente, sin afectar la experiencia del usuario.
+
+Por otro lado, Mariana se encargó de trabajar en la estrategia de pruebas para validar las funcionalidades de la aplicación, especialmente la navegación por el catálogo y la consistencia visual de la presentación de los álbumes. Además, Mariana dedicó tiempo a la documentación de la solución propuesta para Vinilos, detallando los pasos que se seguirán para implementar la funcionalidad, así como la elección de las herramientas de pruebas. Mariana también comenzó a trabajar en la planificación de las pruebas automatizadas, identificando los flujos críticos y preparando el entorno para la implementación con Espresso.
+
+El ambiente de trabajo fue dinámico y orientado a la mejora continua. Se logró mantener una comunicación efectiva entre los miembros del equipo, y todos los avances fueron documentados adecuadamente. Al final de la semana, se dejó preparado el terreno para la próxima fase, donde se dará seguimiento tanto a la implementación del MVVM como a las pruebas automatizadas que se realizarán la próxima semana.
+
+La próxima reunión se fijó para el lunes, en la que se actualizarán los avances y se planificarán las siguientes tareas del proyecto.
+
+# Bitácora Semana 4
+
+Durante la cuarta semana, el equipo de trabajo, conformado por Diego y Mariana, continuó con la implementación de los patrones de arquitectura necesarios para el proyecto. En esta ocasión, Mariana retomó el desarrollo del código para finalizar la implementación del patrón Repository, así como para completar los detalles pendientes de la estructura basada en MVVM (Model-View-ViewModel). Esta labor fue crucial para consolidar una base sólida que permita una correcta separación de responsabilidades en la aplicación.
+
+Posteriormente, el equipo se reunió para discutir en detalle la estrategia de abordaje de la HU001 (Historia de Usuario 1) y la construcción del homepage. A partir de esta sesión de trabajo colaborativo, se definieron las prioridades y la distribución de tareas para asegurar que ambos elementos quedaran correctamente implementados. Mariana se concentró en el desarrollo del homepage, asegurándose de integrar adecuadamente el acceso al catálogo de álbumes utilizando el patrón Repository ya finalizado.
+
+Mientras tanto, Diego enfocó sus esfuerzos en la ejecución de pruebas utilizando Espresso, con el objetivo de validar la estabilidad de la navegación y la presentación de los datos en la aplicación. Se priorizaron los flujos críticos previamente identificados en la planificación de pruebas de la semana anterior, garantizando así una cobertura adecuada en la validación de la funcionalidad.
+
+Al culminar la semana, se generó una versión APK de la aplicación, la cual fue instalada y probada en un dispositivo real. Esta prueba permitió verificar la correcta integración de las funcionalidades, la respuesta de la aplicación bajo condiciones reales y la identificación de ajustes menores que serán abordados en la siguiente etapa.
