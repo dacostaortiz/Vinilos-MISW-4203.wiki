@@ -23,6 +23,9 @@ Para este Sprint se planteó agregar las historias HU003 y HU004:
 
 Resultados de la inspección del código utilizando lint a través de Android Studio.
 
+![inspeccionLint-Inicial](https://github.com/user-attachments/assets/bde16a5b-6e7f-4192-b219-dc79b3efcad9)
+
+
 # Micro Optimizaciones 
 
 Se identificaron varios aspectos por mejorar en el apartado de Performance:
