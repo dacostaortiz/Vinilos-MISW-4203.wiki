@@ -60,6 +60,11 @@ Se identificaron varios aspectos por mejorar en el apartado de Performance:
 - Se optimizó el RecyclerView con DiffUtil, de manera que ya no se utiliza la función notifyDataSetChanged()
 ![diff](https://github.com/user-attachments/assets/dbdee583-b3cb-4b92-a21c-af94a6ec6107)
 
+## Después de Micro-optimizaciones
+
+![inspeccionLint-Post](https://github.com/user-attachments/assets/b0919bb8-e9e0-410b-980d-6f64f30d1fcf)
+
+
 # Profiler
  
 
