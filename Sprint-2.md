@@ -8,7 +8,7 @@ Nota: Hay elementos como el detalle de los albums y Coleccionista que no están 
 
 # Estrategia de Pruebas
 
-
+[Pruebas Vinilos app - Sprint2.pdf](https://github.com/user-attachments/files/20379368/Pruebas.Vinilos.app.-.Sprint2.pdf)
 
 # Resultados de Pruebas E2E Espresso
 
