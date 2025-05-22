@@ -14,6 +14,11 @@ Nota: Hay elementos como el detalle de los albums y Coleccionista que no están 
 
 Para este Sprint se planteó agregar las historias HU003 y HU004:
 
+![performerFragmentTest](https://github.com/user-attachments/assets/ade4581a-6c0a-46f9-aebc-ce0a1f339ab9)
+
+![performerDetailFragmentTest](https://github.com/user-attachments/assets/a9a3a940-7475-47b3-9c43-2695a04f120a)
+
+
 # Code Inspection
 
 Resultados de la inspección del código utilizando lint a través de Android Studio.
