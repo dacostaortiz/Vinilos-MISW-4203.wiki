@@ -30,6 +30,10 @@ Resultados de la inspección del código utilizando lint a través de Android St
 
 Se identificaron varios aspectos por mejorar en el apartado de Performance:
 
+- Se removió código inutilizado
+![unusedCodeRemoved1](https://github.com/user-attachments/assets/6cb27a32-3be3-49ca-9c85-b30854518caf)
+![unusedCodeRemoved2](https://github.com/user-attachments/assets/2ff900b4-ba7f-4777-acb4-f10ae25e02d0)
+
 
 
 # Bitácora Semana 5
