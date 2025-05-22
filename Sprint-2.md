@@ -33,6 +33,35 @@ Se identificaron varios aspectos por mejorar en el apartado de Performance:
 - Se removió código inutilizado
 ![unusedCodeRemoved1](https://github.com/user-attachments/assets/6cb27a32-3be3-49ca-9c85-b30854518caf)
 ![unusedCodeRemoved2](https://github.com/user-attachments/assets/2ff900b4-ba7f-4777-acb4-f10ae25e02d0)
+![unusedCodeRemoved3](https://github.com/user-attachments/assets/51d0e5ab-7b3c-4c4c-8f06-a37119fe8d7c)
+![unusedCodeRemoved4](https://github.com/user-attachments/assets/bb5bf064-b5ca-4fee-b113-98c9f8a618af)
+![unusedCodeRemoved5](https://github.com/user-attachments/assets/41c18d48-5fae-4549-805d-4c31697249f5)
+
+- Se actualizaron versiones de dependencias y librerías, además se eliminaron redundancias en el gradle: 
+
+![dependencias](https://github.com/user-attachments/assets/e452bab5-d411-4ea0-9b70-c58690c40b60)
+
+- Se eliminó el overdraw que existía en el layout principal que dibujaba un fondo blanco innecesario. 
+
+![overdraw](https://github.com/user-attachments/assets/a912e3f0-cc5c-4823-b6f3-3f4580482934)
+
+- Se implementó el uso de caché a través de la creación de una base de datos local aprovechando Room y se crearon las respectivas entidades y los DAOs para su uso.
+![cache](https://github.com/user-attachments/assets/196db0de-aaed-475d-b94a-3fef103b4a82)
+
+- Se mejoró el aspecto visual a través de la visualización de las imágenes de álbums y artistas y se aprovechó el caché para reducir el tráfico de la red cada vez que se recargaba la vista.
+![glide](https://github.com/user-attachments/assets/86cc31fa-2554-407f-8d87-a442cae11cd9)
+![imagenes](https://github.com/user-attachments/assets/09e84793-62bb-4e84-a4b0-489f61d3e047)
+
+# Prácticas para AnRs 
+
+- Se implementaron corrutinas.
+![corrutinas-cache](https://github.com/user-attachments/assets/f6ecf3bc-e9fe-4739-a433-75d7701521dc)
+
+- Se optimizó el RecyclerView con DiffUtil, de manera que ya no se utiliza la función notifyDataSetChanged()
+![diff](https://github.com/user-attachments/assets/dbdee583-b3cb-4b92-a21c-af94a6ec6107)
+
+# Profiler
+ 
 
 
 
