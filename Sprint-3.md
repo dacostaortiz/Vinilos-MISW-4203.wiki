@@ -93,6 +93,7 @@ Se eliminaron los textos hard-coded y se añadieron descripciones de contenido p
 Ejemplo de layouts:
 
 |Home (Español)|Home (Inglés)|
+|----------|---------
 |![homeES](https://github.com/user-attachments/assets/86589e7b-85d0-4c8f-a5b7-643ea88cd55c)|![homeEN](https://github.com/user-attachments/assets/3fb02a39-f9c1-40dc-b827-ef9c14c1e917)|
 
 # Code Inspection
