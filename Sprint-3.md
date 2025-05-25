@@ -14,6 +14,8 @@ Nota: Hay elementos como el detalle de los albums y Coleccionista que no están 
 
 # Accesibilidad e Internacionalización
 
+## Accesibilidad
+
 Para este Sprint se plantearon los siguientes objetivos:
 
 **Validar accesibilidad:** Usar Accessibility Scanner en pantallas clave para detectar violaciones WCAG (contraste, etiquetas, foco).  
@@ -50,3 +52,101 @@ Se usó la aplicación de accesibility en un dispositivo físico donde se hizo l
 | artista-elemento1                                                 | artista-elemento2                                                 | artista-elemento3                                                 |
 |------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|
 | ![artista-elemento1](https://github.com/user-attachments/assets/c5f8e6fa-7491-456f-ba5c-df0752ab5ea3) | ![artista-elemento2](https://github.com/user-attachments/assets/ab67040c-f436-4fbc-ac48-887f0285838f) | ![artista-elemento3](https://github.com/user-attachments/assets/f136437f-238f-40c4-a5b0-0dc497681a7a) |
+
+Después de completar las correcciones, se evidencia que no existen nuevas sugerencias de accesibilidad.
+
+![noSuggestions](https://github.com/user-attachments/assets/a633404d-39b8-48cf-ac1f-245d5afa7674)
+
+## Internacionalización
+
+Durante el Sprint 3 se habilitó **internacionalización (i18n)** para la aplicación Vinyls, incorporando soporte completo para **español (`values-es/`) e inglés (`values-en/`)** y asegurando que cada texto visible o leído por tecnologías de asistencia provenga de recursos localizables.
+
+---
+
+### Idiomas soportados
+| Código | Región |
+|--------|--------|
+| `es`   | Español (Latam) |
+| `en`   | Inglés (US)     | 
+Ambos ficheros contienen 27 cadenas equivalentes que cubren **nombres de vistas, textos descriptivos, mensajes de progreso y descripciones de accesibilidad**.
+
+*Todas* las literales que aparecían en layouts se trasladaron a `@string/*`.  
+Se eliminaron los textos hard-coded y se añadieron descripciones de contenido para íconos (`album_cover_icon`, `performer_icon`, etc.).
+
+### Ajustes en layouts y componentes
+
+* **Toolbar y títulos** → ahora obtienen el texto mediante `@string/app_name`, `@string/albums`, `@string/title_performers`, etc.  
+* **Slogans y subtítulos** → referenciados con `@string/album_slogan`, `@string/performer_slogan`, `@string/home_subtitle`.  
+* **Content Description** → cada `ImageView` y tarjeta (`MaterialCardView`) incluye descripciones dinámicas (`@{``Álbum `` + album.name}`, `@string/performer_image`).  
+* **Etiquetas de accesibilidad** → uso de `android:accessibilityHeading="true"` para encabezados y `android:importantForAccessibility="no"` cuando procede.  
+* **Progreso y estados** → mensajes legibles (`@string/progressBar_desc`, `@string/loading_albums`) añadidos a los `ProgressBar` con `accessibilityLiveRegion="polite"`.
+
+### Buenas prácticas aplicadas
+
+1. **Separación de recursos**: ninguna cadena de texto permanece embebida en código Java/Kotlin ni en XML.  
+2. **Formatos neutros**: fechas y números se formatean con `Locale.getDefault()`.  
+3. **WCAG 2.1 AA**: contraste de color revisado tras el cambio de idioma.  
+
+
+
+
+# Code Inspection
+
+Resultados de la inspección del código utilizando lint a través de Android Studio.
+
+![inspeccionLint-Inicial](https://github.com/user-attachments/assets/bde16a5b-6e7f-4192-b219-dc79b3efcad9)
+
+
+# Micro Optimizaciones 
+
+Se identificaron varios aspectos por mejorar en el apartado de Performance:
+
+- Se removió código inutilizado
+![unusedCodeRemoved1](https://github.com/user-attachments/assets/6cb27a32-3be3-49ca-9c85-b30854518caf)
+![unusedCodeRemoved2](https://github.com/user-attachments/assets/2ff900b4-ba7f-4777-acb4-f10ae25e02d0)
+![unusedCodeRemoved3](https://github.com/user-attachments/assets/51d0e5ab-7b3c-4c4c-8f06-a37119fe8d7c)
+![unusedCodeRemoved4](https://github.com/user-attachments/assets/bb5bf064-b5ca-4fee-b113-98c9f8a618af)
+![unusedCodeRemoved5](https://github.com/user-attachments/assets/41c18d48-5fae-4549-805d-4c31697249f5)
+
+- Se actualizaron versiones de dependencias y librerías, además se eliminaron redundancias en el gradle: 
+
+![dependencias](https://github.com/user-attachments/assets/e452bab5-d411-4ea0-9b70-c58690c40b60)
+
+- Se eliminó el overdraw que existía en el layout principal que dibujaba un fondo blanco innecesario. 
+
+![overdraw](https://github.com/user-attachments/assets/a912e3f0-cc5c-4823-b6f3-3f4580482934)
+
+- Se implementó el uso de caché a través de la creación de una base de datos local aprovechando Room y se crearon las respectivas entidades y los DAOs para su uso.
+![cache](https://github.com/user-attachments/assets/196db0de-aaed-475d-b94a-3fef103b4a82)
+
+- Se mejoró el aspecto visual a través de la visualización de las imágenes de álbums y artistas y se aprovechó el caché para reducir el tráfico de la red cada vez que se recargaba la vista.
+![glide](https://github.com/user-attachments/assets/86cc31fa-2554-407f-8d87-a442cae11cd9)
+![imagenes](https://github.com/user-attachments/assets/09e84793-62bb-4e84-a4b0-489f61d3e047)
+
+# Prácticas para AnRs 
+
+- Se implementaron corrutinas.
+![corrutinas-cache](https://github.com/user-attachments/assets/f6ecf3bc-e9fe-4739-a433-75d7701521dc)
+
+- Se optimizó el RecyclerView con DiffUtil, de manera que ya no se utiliza la función notifyDataSetChanged()
+![diff](https://github.com/user-attachments/assets/dbdee583-b3cb-4b92-a21c-af94a6ec6107)
+
+## Después de Micro-optimizaciones
+
+![inspeccionLint-Post](https://github.com/user-attachments/assets/b0919bb8-e9e0-410b-980d-6f64f30d1fcf)
+
+
+# Profiler
+ 
+
+
+
+# Bitácora Semana 7
+
+Durante la semana 7 se avanzó en la implementación de las dos historias de usuario HU003 y HU004, se hicieron sus respectivas pruebas unitarias, se avanzó en las micro-optimizaciones y se compensó el trabajo retrasado para lograr hacer release del segundo sprint, en pro de alcanzar la meta de entregar el tercer sprint en la fecha límite inicialmente pactada que es al cierre de la Semana 8.
+
+# Bitácora Semana 8
+
+
+
+
