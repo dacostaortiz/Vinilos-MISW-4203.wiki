@@ -27,26 +27,31 @@ Se usó la aplicación de accesibility en un dispositivo físico donde se hizo l
 |----------|
 |![Homepage](https://github.com/user-attachments/assets/24bcab04-9e01-46ad-9f7e-764184f9e66f) |
 
+
 #### Album Page
 
-| Elemento | Componente                             | Issue detectado                                                      | Recomendación                                                            | Imagen |
-|----------|----------------------------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------|--------|
-| 1 | Toolbar (`com.app.vinilos_misw4203:id/my_toolbar`) | Altura fija que impide escalado de texto (“Text Scaling”).             | Ajustar `layout_height` a `wrap_content` o permitir `minHeight` dinámico para que el texto escale. |
-![albumns-elemento1](https://github.com/user-attachments/assets/b2276559-78e1-4f6d-9373-5d67cc2c15ee)
-{width=50%}|
-| 2 | Títulos “Álbums”                       | Múltiples vistas con la misma descripción “Álbums” — duplicación de Item descriptions. | Eliminar duplicados o usar `android:importantForAccessibility="no"` en elementos puramente decorativos, dejando sólo uno con descripción. |
-![albums-elemento2](https://github.com/user-attachments/assets/d0e50e46-8e50-4b25-9dd3-5a7e23283a97)
-{width=50%}|
-| 3 | RecyclerView (`com.app.vinilos_misw4203:id/albumsRv`) |No tiene `contentDescription` — el scanner indica “Item label” faltante. | Añadir `android:contentDescription="Lista de álbumes"` al RecyclerView.|
-![albums-elemento3](https://github.com/user-attachments/assets/1758f47c-6648-42fe-a8f2-d01b26338e10)
-{width=50%}|
+| Elemento | Componente                             | Issue detectado                                                      | Recomendación                                                            |
+|----------|----------------------------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------|
+| 1        | Toolbar (`com.app.vinilos_misw4203:id/my_toolbar`) | Altura fija que impide escalado de texto (“Text Scaling”).             | Ajustar `layout_height` a `wrap_content` o permitir `minHeight` dinámico para que el texto escale. |
+| 2        | Títulos “Álbums”                       | Múltiples vistas con la misma descripción “Álbums” — duplicación de Item descriptions. | Eliminar duplicados o usar `android:importantForAccessibility="no"` en elementos puramente decorativos, dejando sólo uno con descripción. |
+| 3        | RecyclerView (`com.app.vinilos_misw4203:id/albumsRv`) | No tiene `contentDescription` — el scanner indica “Item label” faltante. | Añadir `android:contentDescription="Lista de álbumes"` al RecyclerView.   |
+
+| Elemento | Imagen |
+|----------|--------|
+| 1        | ![albumns-elemento1](https://github.com/user-attachments/assets/b2276559-78e1-4f6d-9373-5d67cc2c15ee) |
+| 2        | ![albums-elemento2](https://github.com/user-attachments/assets/d0e50e46-8e50-4b25-9dd3-5a7e23283a97) |
+| 3        | ![albums-elemento3](https://github.com/user-attachments/assets/1758f47c-6648-42fe-a8f2-d01b26338e10) |
 
 #### Artist Page
 
-| Elemento | Componente                                | Issue detectado                                                       | Recomendación                                                              | Imagen |
-|----------|-------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------------|--------|
-| 1 | Toolbar (com.app.vinilos_misw4203:id/my_toolbar)  | Altura fija que impide escalado de texto (“Text Scaling”).             | Ajustar layout_height a wrap_content o permitir minHeight dinámico para que el texto escale. |![artista-elemento1](https://github.com/user-attachments/assets/c5f8e6fa-7491-456f-ba5c-df0752ab5ea3){width=50%}|
-| 2 | Títulos “Artistas”                        | Múltiples vistas con la misma descripción “Artistas” — duplicación de Item descriptions. | Eliminar duplicados o usar android:importantForAccessibility="no" en elementos puramente decorativos, dejando sólo uno con descripción. |![artista-elemento2](https://github.com/user-attachments/assets/ab67040c-f436-4fbc-ac48-887f0285838f){width=50%}|
-| 3 | RecyclerView (com.app.vinilos_misw4203:id/performers_rv) | No tiene contentDescription — el scanner indica “Item label” faltante. | Añadir android:contentDescription="Lista de artistas" al RecyclerView.     |![artista-elemento3](https://github.com/user-attachments/assets/f136437f-238f-40c4-a5b0-0dc497681a7a){width=50%}|
+| Elemento | Componente                                | Issue detectado                                                       | Recomendación                                                              |
+|----------|-------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| 1        | Toolbar (`com.app.vinilos_misw4203:id/my_toolbar`)  | Altura fija que impide escalado de texto (“Text Scaling”).             | Ajustar `layout_height` a `wrap_content` o permitir `minHeight` dinámico para que el texto escale. |
+| 2        | Títulos “Artistas”                        | Múltiples vistas con la misma descripción “Artistas” — duplicación de Item descriptions. | Eliminar duplicados o usar `android:importantForAccessibility="no"` en elementos puramente decorativos, dejando sólo uno con descripción. |
+| 3        | RecyclerView (`com.app.vinilos_misw4203:id/performers_rv`) | No tiene `contentDescription` — el scanner indica “Item label” faltante. | Añadir `android:contentDescription="Lista de artistas"` al RecyclerView.     |
 
-
+| Elemento | Imagen |
+|----------|--------|
+| 1        | ![artista-elemento1](https://github.com/user-attachments/assets/c5f8e6fa-7491-456f-ba5c-df0752ab5ea3) |
+| 2        | ![artista-elemento2](https://github.com/user-attachments/assets/ab67040c-f436-4fbc-ac48-887f0285838f) |
+| 3        | ![artista-elemento3](https://github.com/user-attachments/assets/f136437f-238f-40c4-a5b0-0dc497681a7a) |
