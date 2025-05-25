@@ -11,3 +11,16 @@ Nota: Hay elementos como el detalle de los albums y Coleccionista que no están 
 # Estrategia de Pruebas
 
 [PruebasVinilos.app-Sprint3-Final.pdf](https://github.com/user-attachments/files/20428645/PruebasVinilos.app-Sprint3-Final.pdf)
+
+# Accesibilidad e Internacionalización
+
+Para este Sprint se plantearon los siguientes objetivos:
+
+**Validar accesibilidad:** Usar Accessibility Scanner en pantallas clave para detectar violaciones WCAG (contraste, etiquetas, foco).  
+**Verificar internacionalización:** Cambiar locale en emulador/dispositivo y comprobar que todas las cadenas, formatos de fecha/moneda y layouts se adaptan correctamente.
+
+| Home page | 
+|----------|
+|
+![Homepage](https://github.com/user-attachments/assets/24bcab04-9e01-46ad-9f7e-764184f9e66f) |
+
