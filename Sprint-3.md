@@ -164,6 +164,9 @@ Durante la semana 7 se avanzó en la implementación de las dos historias de usu
 
 # Bitácora Semana 8
 
-
-
+Durante la semana 8 se continuó el avance del tercer sprint, se definió el alcance de la accesibilidad y la internacionalización. Se procedió a hacer las pruebas sobre las interfaces y a hacer ajustes menores al código en base a las sugerencias de la herramienta. Se procedió a agregar las etiquetas de descripciones mejorando así la aplicación.
+Se ajustaron los archivos de recursos strings.xml para español (carpeta values) e inglés (carpeta values-en) y eliminamos todas las literales incrustadas en layouts y código, de modo que las veintisiete cadenas necesarias quedaran completamente traducidas.
+Una vez preparados los recursos, refactorizamos doce pantallas para que consumieran esas cadenas y añadimos descripciones de contenido, encabezados de accesibilidad y propiedades.
+Concluido el ajuste visual, actualizamos la Estrategia de Pruebas: incorporamos objetivos, técnicas y actividades específicas para i18n y accesibilidad.
+Luego se incluyó en la wiki los avances y se preparó el APK para el tercer release, logrando alcanzar el objetivo trazado.
 
