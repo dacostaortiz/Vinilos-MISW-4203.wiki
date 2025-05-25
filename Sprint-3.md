@@ -107,6 +107,7 @@ Para este Sprint se planteó agregar las historias HU003 y HU004:
 
 ![performerDetailFragmentTest](https://github.com/user-attachments/assets/a9a3a940-7475-47b3-9c43-2695a04f120a)
 
+## Pruebas de reconocimiento
 Se hicieron pruebas de reconocimiento con la herramienta TestLab en Firebase de Google
 
 ![reconocimiento](https://github.com/user-attachments/assets/0b9db4ae-58d3-4036-acb1-9db8bfa198e6)
