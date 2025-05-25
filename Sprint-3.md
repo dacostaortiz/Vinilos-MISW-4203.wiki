@@ -27,7 +27,6 @@ Se usó la aplicación de accesibility en un dispositivo físico donde se hizo l
 |----------|
 |![Homepage](https://github.com/user-attachments/assets/24bcab04-9e01-46ad-9f7e-764184f9e66f) |
 
-
 #### Album Page
 
 | Elemento | Componente                             | Issue detectado                                                      | Recomendación                                                            |
@@ -36,13 +35,11 @@ Se usó la aplicación de accesibility en un dispositivo físico donde se hizo l
 | 2        | Títulos “Álbums”                       | Múltiples vistas con la misma descripción “Álbums” — duplicación de Item descriptions. | Eliminar duplicados o usar `android:importantForAccessibility="no"` en elementos puramente decorativos, dejando sólo uno con descripción. |
 | 3        | RecyclerView (`com.app.vinilos_misw4203:id/albumsRv`) | No tiene `contentDescription` — el scanner indica “Item label” faltante. | Añadir `android:contentDescription="Lista de álbumes"` al RecyclerView.   |
 
-| Elemento | Imagen |
-|----------|--------|
-| 1        | ![albumns-elemento1](https://github.com/user-attachments/assets/b2276559-78e1-4f6d-9373-5d67cc2c15ee) |
-| 2        | ![albums-elemento2](https://github.com/user-attachments/assets/d0e50e46-8e50-4b25-9dd3-5a7e23283a97) |
-| 3        | ![albums-elemento3](https://github.com/user-attachments/assets/1758f47c-6648-42fe-a8f2-d01b26338e10) |
+| albumns-elemento1                                                   | albums-elemento2                                                    | albums-elemento3                                                    |
+|---------------------------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------------------------|
+| ![albumns-elemento1](https://github.com/user-attachments/assets/b2276559-78e1-4f6d-9373-5d67cc2c15ee) | ![albums-elemento2](https://github.com/user-attachments/assets/d0e50e46-8e50-4b25-9dd3-5a7e23283a97) | ![albums-elemento3](https://github.com/user-attachments/assets/1758f47c-6648-42fe-a8f2-d01b26338e10) |
 
-#### Artist Page
+#### Performer Page
 
 | Elemento | Componente                                | Issue detectado                                                       | Recomendación                                                              |
 |----------|-------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------------|
@@ -50,8 +47,6 @@ Se usó la aplicación de accesibility en un dispositivo físico donde se hizo l
 | 2        | Títulos “Artistas”                        | Múltiples vistas con la misma descripción “Artistas” — duplicación de Item descriptions. | Eliminar duplicados o usar `android:importantForAccessibility="no"` en elementos puramente decorativos, dejando sólo uno con descripción. |
 | 3        | RecyclerView (`com.app.vinilos_misw4203:id/performers_rv`) | No tiene `contentDescription` — el scanner indica “Item label” faltante. | Añadir `android:contentDescription="Lista de artistas"` al RecyclerView.     |
 
-| Elemento | Imagen |
-|----------|--------|
-| 1        | ![artista-elemento1](https://github.com/user-attachments/assets/c5f8e6fa-7491-456f-ba5c-df0752ab5ea3) |
-| 2        | ![artista-elemento2](https://github.com/user-attachments/assets/ab67040c-f436-4fbc-ac48-887f0285838f) |
-| 3        | ![artista-elemento3](https://github.com/user-attachments/assets/f136437f-238f-40c4-a5b0-0dc497681a7a) |
+| artista-elemento1                                                 | artista-elemento2                                                 | artista-elemento3                                                 |
+|------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|
+| ![artista-elemento1](https://github.com/user-attachments/assets/c5f8e6fa-7491-456f-ba5c-df0752ab5ea3) | ![artista-elemento2](https://github.com/user-attachments/assets/ab67040c-f436-4fbc-ac48-887f0285838f) | ![artista-elemento3](https://github.com/user-attachments/assets/f136437f-238f-40c4-a5b0-0dc497681a7a) |
