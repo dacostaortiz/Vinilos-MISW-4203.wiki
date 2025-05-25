@@ -27,21 +27,47 @@ Se usó la aplicación de accesibility en un dispositivo físico donde se hizo l
 |----------|
 |![Homepage](https://github.com/user-attachments/assets/24bcab04-9e01-46ad-9f7e-764184f9e66f) |
 
-#### Album Page
+<table>
+  <colgroup>
+    <col style="width:16.6%">
+    <col style="width:16.6%">
+    <col style="width:16.6%">
+    <col style="width:50%">
+  </colgroup>
+  <thead>
+    <tr>
+      <th>Elemento</th>
+      <th>Componente</th>
+      <th>Issue detectado</th>
+      <th>Recomendación</th>
+      <th>Imagen</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Toolbar (<code>com.app.vinilos_misw4203:id/my_toolbar</code>)</td>
+      <td>Altura fija que impide escalado de texto (“Text Scaling”).</td>
+      <td>Ajustar <code>layout_height</code> a <code>wrap_content</code> o permitir <code>minHeight</code> dinámico para que el texto escale.</td>
+      <td><img src="https://github.com/user-attachments/assets/c5f8e6fa-7491-456f-ba5c-df0752ab5ea3" alt="artista-elemento1" style="max-width:100%;"></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Títulos “Artistas”</td>
+      <td>Múltiples vistas con la misma descripción “Artistas” — duplicación de Item descriptions.</td>
+      <td>Eliminar duplicados o usar <code>android:importantForAccessibility="no"</code> en elementos puramente decorativos.</td>
+      <td><img src="https://github.com/user-attachments/assets/ab67040c-f436-4fbc-ac48-887f0285838f" alt="artista-elemento2" style="max-width:100%;"></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>RecyclerView (<code>com.app.vinilos_misw4203:id/performers_rv</code>)</td>
+      <td>No tiene <code>contentDescription</code> — “Item label” faltante.</td>
+      <td>Añadir <code>android:contentDescription="Lista de artistas"</code> al RecyclerView.</td>
+      <td><img src="https://github.com/user-attachments/assets/f136437f-238f-40c4-a5b0-0dc497681a7a" alt="artista-elemento3" style="max-width:100%;"></td>
+    </tr>
+  </tbody>
+</table>
 
-| Elemento | Componente                             | Issue detectado                                                      | Recomendación                                                            | Imagen |
-|----------|----------------------------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------|--------|
-| 1        | Toolbar (`com.app.vinilos_misw4203:id/my_toolbar`) | Altura fija que impide escalado de texto (“Text Scaling”).| Ajustar `layout_height` a `wrap_content` o permitir `minHeight` dinámico para que el texto escale.|![albumns-elemento1](https://github.com/user-attachments/assets/92d073e1-210f-4936-bcef-6ddf10a7abd2)|
-| 2        | Títulos “Álbums”                       | Múltiples vistas con la misma descripción “Álbums” — duplicación de Item descriptions. | Eliminar duplicados o usar `android:importantForAccessibility="no"` en elementos puramente decorativos, dejando sólo uno con descripción. |![albums-elemento2](https://github.com/user-attachments/assets/840e9523-6ead-45fc-8757-1c5710f8d1e1)|
-| 3        | RecyclerView (`com.app.vinilos_misw4203:id/albumsRv`) | No tiene `contentDescription` — el scanner indica “Item label” faltante. | Añadir `android:contentDescription="Lista de álbumes"` al RecyclerView.   |![albums-elemento3](https://github.com/user-attachments/assets/81ed78bf-76a7-4878-9cfd-88f41fd5f47c)|
-
-#### Artist Page
-
-| Elemento | Componente                                | Issue detectado                                                       | Recomendación                                                              | Imagen |
-|----------|-------------------------------------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------------|--------|
-| 1        | Toolbar (`com.app.vinilos_misw4203:id/my_toolbar`)  | Altura fija que impide escalado de texto (“Text Scaling”).             | Ajustar `layout_height` a `wrap_content` o permitir `minHeight` dinámico para que el texto escale. |![artista-elemento1](https://github.com/user-attachments/assets/c5f8e6fa-7491-456f-ba5c-df0752ab5ea3)|
-| 2        | Títulos “Artistas”                        | Múltiples vistas con la misma descripción “Artistas” — duplicación de Item descriptions. | Eliminar duplicados o usar `android:importantForAccessibility="no"` en elementos puramente decorativos, dejando sólo uno con descripción. |![artista-elemento2](https://github.com/user-attachments/assets/ab67040c-f436-4fbc-ac48-887f0285838f)|
-| 3        | RecyclerView (`com.app.vinilos_misw4203:id/performers_rv`) | No tiene `contentDescription` — el scanner indica “Item label” faltante. | Añadir `android:contentDescription="Lista de artistas"` al RecyclerView.     |![artista-elemento3](https://github.com/user-attachments/assets/f136437f-238f-40c4-a5b0-0dc497681a7a)|
 
 
 
