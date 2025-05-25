@@ -21,6 +21,5 @@ Para este Sprint se plantearon los siguientes objetivos:
 
 | Home page | 
 |----------|
-|
-![Homepage](https://github.com/user-attachments/assets/24bcab04-9e01-46ad-9f7e-764184f9e66f) |
+|![Homepage](https://github.com/user-attachments/assets/24bcab04-9e01-46ad-9f7e-764184f9e66f) |
 
