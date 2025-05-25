@@ -96,6 +96,17 @@ Ejemplo de layouts:
 |----------|---------
 |![homeES](https://github.com/user-attachments/assets/86589e7b-85d0-4c8f-a5b7-643ea88cd55c)|![homeEN](https://github.com/user-attachments/assets/3fb02a39-f9c1-40dc-b827-ef9c14c1e917)|
 
+
+# Resultados de Pruebas E2E Espresso
+
+Para este Sprint se planteó agregar las historias HU003 y HU004:
+
+![performerFragmentTest](https://github.com/user-attachments/assets/ade4581a-6c0a-46f9-aebc-ce0a1f339ab9)
+
+![performerDetailFragmentTest](https://github.com/user-attachments/assets/a9a3a940-7475-47b3-9c43-2695a04f120a)
+
+
+
 # Code Inspection
 
 Resultados de la inspección del código utilizando lint a través de Android Studio.
