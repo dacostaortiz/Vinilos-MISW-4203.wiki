@@ -160,6 +160,11 @@ Se identificaron varios aspectos por mejorar en el apartado de Performance:
 
 ![inspeccionLint-Post](https://github.com/user-attachments/assets/b0919bb8-e9e0-410b-980d-6f64f30d1fcf)
 
+## Post tercer sprint
+
+![micropost](https://github.com/user-attachments/assets/b2f8ef9b-65d5-47b9-b1d7-653d9f237216)
+
+
 
 # Profiler
  
