@@ -56,6 +56,8 @@ Se usó la aplicación de accesibility en un dispositivo físico donde se hizo l
 Después de completar las correcciones, se evidencia que no existen nuevas sugerencias de accesibilidad.
 
 ![noSuggestions](https://github.com/user-attachments/assets/a633404d-39b8-48cf-ac1f-245d5afa7674)
+![pruebaAccesibilidad](https://github.com/user-attachments/assets/45ceaf56-3c94-4557-ba6d-6c4a12b39b36)
+
 
 ## Internacionalización
 
@@ -105,6 +107,11 @@ Para este Sprint se planteó agregar las historias HU003 y HU004:
 
 ![performerDetailFragmentTest](https://github.com/user-attachments/assets/a9a3a940-7475-47b3-9c43-2695a04f120a)
 
+Se hicieron pruebas de reconocimiento con la herramienta TestLab en Firebase de Google
+
+![reconocimiento](https://github.com/user-attachments/assets/0b9db4ae-58d3-4036-acb1-9db8bfa198e6)
+
+Debido a que el backend dispuesto para el desarrollo de la asignatura se ha encontrado fuera de línea, no se carga el contenido del layout de álbums ni de artistas y por tanto no se puede acceder al detalle de los artistas porque ninguno fue cargado.
 
 
 # Code Inspection
@@ -155,6 +162,11 @@ Se identificaron varios aspectos por mejorar en el apartado de Performance:
 
 # Profiler
  
+Profiling antes de las micro-optimizaciones
+![preMicroOp](https://github.com/user-attachments/assets/750499ae-f7bd-4561-a404-d3f32ba043c9)
+
+Post micro-optimizaciones
+![postMicroOp](https://github.com/user-attachments/assets/576bd71f-34b8-44d6-84a2-91f0a368be04)
 
 
 
